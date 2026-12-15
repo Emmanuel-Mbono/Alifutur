@@ -1,0 +1,1 @@
+from api_predictions import app
