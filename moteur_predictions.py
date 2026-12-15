@@ -11,8 +11,8 @@ Modèles :
 """
 import numpy as np
 import pandas as pd
-
-FICHIER = "donnees_reelles.csv"
+from pathlib import Path
+FICHIER = str(Path(__file__).parent / "donnees_reelles.csv")
 GROUPES = ["Cereales", "Fruits", "Legumes", "Lait", "Viande"]
 VARIABLES = ["revenu", "prix_riz", "urbanisation"]
 ANNEE_FIN = 2036

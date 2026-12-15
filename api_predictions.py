@@ -7,6 +7,7 @@ Puis ouvrir http://127.0.0.1:8000
 from fastapi import FastAPI
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
+from pathlib import Path
 
 import moteur_predictions as moteur
 
